@@ -1,0 +1,1540 @@
+// Microsoft Visual C++ generated resource script.
+
+
+
+//
+
+
+
+#include "resource.h"
+
+
+
+
+
+
+
+#define APSTUDIO_READONLY_SYMBOLS
+
+
+
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+//
+
+
+
+// Generated from the TEXTINCLUDE 2 resource.
+
+
+
+//
+
+
+
+#include "winres.h"
+
+
+
+
+
+
+
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#undef APSTUDIO_READONLY_SYMBOLS
+
+
+
+
+
+
+
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+// English (United States) resources
+
+
+
+
+
+
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+
+
+
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+
+
+
+#pragma code_page(1252)
+
+
+
+
+
+
+
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+//
+
+
+
+// Dialog
+
+
+
+//
+
+
+
+
+
+
+
+IDD_PANEL DIALOGEX 0, 0, 382, 273
+
+
+
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_CLIPCHILDREN | WS_CLIPSIBLINGS
+
+
+
+CLASS "CoolPickerMainPanel"
+
+
+
+CAPTION "Color"
+
+
+
+FONT 8, "Segoe UI", 0, 0, 0x1
+
+
+
+BEGIN
+
+
+
+    LTEXT           "Values:",IDC_LBL_SLIDERS,214,3,28,9
+
+
+
+    CONTROL         "0-255",IDC_RAD_R255,"Button",BS_AUTORADIOBUTTON | BS_NOTIFY | WS_GROUP | WS_TABSTOP | WS_CLIPSIBLINGS,246,3,37,9
+
+
+
+    CONTROL         "0-100",IDC_RAD_R100,"Button",BS_AUTORADIOBUTTON | BS_NOTIFY | WS_TABSTOP | WS_CLIPSIBLINGS,287,3,34,9
+
+
+
+    CONTROL         "0-1.0",IDC_RAD_R1FLOAT,"Button",BS_AUTORADIOBUTTON | BS_NOTIFY | WS_TABSTOP | WS_CLIPSIBLINGS,325,3,38,9
+
+
+
+    LTEXT           "RGB",IDC_TITLE_RGB,214,14,70,8,SS_NOTIFY
+
+
+
+    LTEXT           "Red",IDC_LBL_RED,220,25,23,10
+
+
+
+    CONTROL         "",IDC_RED_RAMP,"CustColorRamp",0x0,255,25,89,10
+
+
+
+    CONTROL         "",IDC_RED_EDIT,"CustEdit",WS_TABSTOP,345,25,23,10
+
+
+
+    CONTROL         "",IDC_RED_SPIN,"SpinnerControl",0x0,369,25,7,10
+
+
+
+    LTEXT           "Green",IDC_LBL_GREEN,220,35,23,10
+
+
+
+    CONTROL         "",IDC_GREEN_RAMP,"CustColorRamp",0x0,255,35,89,10
+
+
+
+    CONTROL         "",IDC_GREEN_EDIT,"CustEdit",WS_TABSTOP,345,35,23,10
+
+
+
+    CONTROL         "",IDC_GREEN_SPIN,"SpinnerControl",0x0,369,35,7,10
+
+
+
+    LTEXT           "Blue",IDC_LBL_BLUE,220,45,23,10
+
+
+
+    CONTROL         "",IDC_BLUE_RAMP,"CustColorRamp",0x0,255,45,89,10
+
+
+
+    CONTROL         "",IDC_BLUE_EDIT,"CustEdit",WS_TABSTOP,345,45,23,10
+
+
+
+    CONTROL         "",IDC_BLUE_SPIN,"SpinnerControl",0x0,369,45,7,10
+
+
+
+    LTEXT           "HSV",IDC_TITLE_HSV,214,60,70,8,SS_NOTIFY
+
+
+
+    LTEXT           "Hue",IDC_LBL_HUE,220,71,23,10
+
+
+
+    CONTROL         "",IDC_HUE_RAMP,"CustColorRamp",0x0,255,71,89,10
+
+
+
+    CONTROL         "",IDC_HUE_EDIT,"CustEdit",WS_TABSTOP,345,71,23,10
+
+
+
+    CONTROL         "",IDC_HUE_SPIN,"SpinnerControl",0x0,369,71,7,10
+
+
+
+    LTEXT           "Saturation",IDC_LBL_SAT,220,81,34,10
+
+
+
+    CONTROL         "",IDC_SAT_RAMP,"CustColorRamp",0x0,255,81,89,10
+
+
+
+    CONTROL         "",IDC_SAT_EDIT,"CustEdit",WS_TABSTOP,345,81,23,10
+
+
+
+    CONTROL         "",IDC_SAT_SPIN,"SpinnerControl",0x0,369,81,7,10
+
+
+
+    LTEXT           "Value",IDC_LBL_VAL,220,91,23,10
+
+
+
+    CONTROL         "",IDC_VAL_RAMP,"CustColorRamp",0x0,255,91,89,10
+
+
+
+    CONTROL         "",IDC_VAL_EDIT,"CustEdit",WS_TABSTOP,345,91,23,10
+
+
+
+    CONTROL         "",IDC_VAL_SPIN,"SpinnerControl",0x0,369,91,7,10
+
+
+
+    LTEXT           "CMYK",IDC_TITLE_CMYK,214,106,70,8,SS_NOTIFY
+
+
+
+    LTEXT           "Cyan",IDC_LBL_CYAN,220,117,34,10
+
+
+
+    CONTROL         "",IDC_CYAN_RAMP,"CustColorRamp",0x0,255,117,89,10
+
+
+
+    CONTROL         "",IDC_CYAN_EDIT,"CustEdit",WS_TABSTOP,345,117,23,10
+
+
+
+    CONTROL         "",IDC_CYAN_SPIN,"SpinnerControl",0x0,369,117,7,10
+
+
+
+    LTEXT           "Magenta",IDC_LBL_MAGENTA,220,127,34,10
+
+
+
+    CONTROL         "",IDC_MAGENTA_RAMP,"CustColorRamp",0x0,255,127,89,10
+
+
+
+    CONTROL         "",IDC_MAGENTA_EDIT,"CustEdit",WS_TABSTOP,345,127,23,10
+
+
+
+    CONTROL         "",IDC_MAGENTA_SPIN,"SpinnerControl",0x0,369,127,7,10
+
+
+
+    LTEXT           "Yellow",IDC_LBL_YELLOW,220,137,34,10
+
+
+
+    CONTROL         "",IDC_YELLOW_RAMP,"CustColorRamp",0x0,255,137,89,10
+
+
+
+    CONTROL         "",IDC_YELLOW_EDIT,"CustEdit",WS_TABSTOP,345,137,23,10
+
+
+
+    CONTROL         "",IDC_YELLOW_SPIN,"SpinnerControl",0x0,369,137,7,10
+
+
+
+    LTEXT           "Black",IDC_LBL_BLACK,220,147,34,10
+
+
+
+    CONTROL         "",IDC_BLACK_RAMP,"CustColorRamp",0x0,255,147,89,10
+
+
+
+    CONTROL         "",IDC_BLACK_EDIT,"CustEdit",WS_TABSTOP,345,147,23,10
+
+
+
+    CONTROL         "",IDC_BLACK_SPIN,"SpinnerControl",0x0,369,147,7,10
+
+
+
+    LTEXT           "Advanced",IDC_TITLE_ADVANCED,214,162,70,8,SS_NOTIFY
+
+
+
+    LTEXT           "Temp",IDC_LBL_TEMP,220,173,33,10
+
+
+
+    CONTROL         "",IDC_TEMP_RAMP,"CustColorRamp",0x0,255,173,89,10
+
+
+
+    CONTROL         "",IDC_TEMP_EDIT,"CustEdit",WS_TABSTOP,345,173,23,10
+
+
+
+    CONTROL         "",IDC_TEMP_SPIN,"SpinnerControl",0x0,369,173,7,10
+
+
+
+    LTEXT           "Albedo",IDC_LBL_ALBEDO,220,183,33,10
+
+
+
+    CONTROL         "",IDC_ALBEDO_RAMP,"CustColorRamp",0x0,255,183,89,10
+
+
+
+    CONTROL         "",IDC_ALBEDO_EDIT,"CustEdit",WS_TABSTOP,345,183,23,10
+
+
+
+    CONTROL         "",IDC_ALBEDO_SPIN,"SpinnerControl",0x0,369,183,7,10
+
+
+
+    LTEXT           "HEX",IDC_LBL_HEX,220,193,33,10
+
+
+
+    CONTROL         "",IDC_HEX_EDIT,"CustEdit",WS_TABSTOP,255,193,89,10
+
+
+
+    PUSHBUTTON      "Copy",IDC_HEX_COPY,345,193,31,10,BS_FLAT
+
+
+
+    LTEXT           "RAL",IDC_LBL_RAL,220,203,33,10
+
+
+
+    CONTROL         "",IDC_RAL_EDIT,"CustEdit",WS_TABSTOP,255,203,76,10
+
+
+
+    PUSHBUTTON      "",IDC_RAL_DROPBTN,332,203,12,10,BS_OWNERDRAW
+
+
+
+    PUSHBUTTON      "Copy",IDC_RAL_COPY,345,203,31,10,BS_FLAT
+
+
+
+        CONTROL         "",IDC_HIST_SWATCH1,"Button",BS_OWNERDRAW | WS_TABSTOP,7,234,14,13
+
+
+
+    CONTROL         "",IDC_HIST_SWATCH2,"Button",BS_OWNERDRAW | WS_TABSTOP,23,234,14,13
+
+
+
+    CONTROL         "",IDC_HIST_SWATCH3,"Button",BS_OWNERDRAW | WS_TABSTOP,39,234,14,13
+
+
+
+    CONTROL         "",IDC_HIST_SWATCH4,"Button",BS_OWNERDRAW | WS_TABSTOP,55,234,14,13
+
+
+
+    CONTROL         "",IDC_HIST_SWATCH5,"Button",BS_OWNERDRAW | WS_TABSTOP,71,234,14,13
+
+
+
+    CONTROL         "",IDC_HIST_SWATCH6,"Button",BS_OWNERDRAW | WS_TABSTOP,87,234,14,13
+
+
+
+    CONTROL         "",IDC_HIST_SWATCH7,"Button",BS_OWNERDRAW | WS_TABSTOP,103,234,14,13
+
+
+
+    CONTROL         "",IDC_HIST_SWATCH8,"Button",BS_OWNERDRAW | WS_TABSTOP,119,234,14,13
+
+
+
+    CONTROL         "",IDC_HIST_SWATCH9,"Button",BS_OWNERDRAW | WS_TABSTOP,135,234,14,13
+
+
+
+    CONTROL         "",IDC_HIST_SWATCH10,"Button",BS_OWNERDRAW | WS_TABSTOP,151,234,14,13
+
+
+
+    CONTROL         "",IDC_HIST_SWATCH11,"Button",BS_OWNERDRAW | WS_TABSTOP,167,234,14,13
+
+
+
+    CONTROL         "",IDC_HIST_SWATCH12,"Button",BS_OWNERDRAW | WS_TABSTOP,183,234,14,13
+
+
+
+CONTROL         "",IDC_ORIGINAL_SWATCH,"CustColorSwatch",0x0,208,234,39,13
+
+
+
+    CONTROL         "",IDC_MIX_RAMP,"CustColorRamp",0x0,249,234,84,13
+
+
+
+    CONTROL         "",IDC_CURRENT_SWATCH,"CustColorSwatch",0x0,336,234,40,13
+
+
+
+    CONTROL         "Reset",IDRESET,"CustButton",WS_TABSTOP,208,252,53,14
+
+
+
+    CONTROL         "OK",IDOK,"CustButton",WS_TABSTOP,266,252,54,14
+
+
+
+    CONTROL         "Cancel",IDCANCEL,"CustButton",WS_TABSTOP,324,252,52,14
+
+
+
+    CONTROL         "",IDC_BIG_PICKER,"CustColorBig",WS_CLIPCHILDREN | WS_CLIPSIBLINGS | WS_TABSTOP,7,18,197,214
+
+    PUSHBUTTON      "HS",IDC_PLANE_BTN_HS,7,216,22,12,BS_OWNERDRAW
+
+    PUSHBUTTON      "HV",IDC_PLANE_BTN_HV,31,216,22,12,BS_OWNERDRAW
+
+    PUSHBUTTON      "SV",IDC_PLANE_BTN_SV,55,216,22,12,BS_OWNERDRAW
+
+    COMBOBOX        IDC_PLANE_COMBO,79,216,125,160,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+
+
+
+    CONTROL         "Plane",IDC_MODE_PLANE,"CustButton",WS_TABSTOP,4,2,38,12
+
+
+
+    CONTROL         "Tri",IDC_MODE_TRI,"CustButton",WS_TABSTOP,44,2,38,12
+
+
+
+    CONTROL         "Mixer",IDC_MODE_MIXER,"CustButton",WS_TABSTOP,84,2,38,12
+
+
+
+    CONTROL         "Harmony",IDC_MODE_HARMONY,"CustButton",WS_TABSTOP,124,2,40,12
+
+
+
+    CONTROL         "Library",IDC_MODE_LIBRARY,"CustButton",WS_TABSTOP,166,2,39,12
+
+
+
+    PUSHBUTTON      "About",IDC_ABOUT,7,253,30,12,BS_FLAT
+
+
+
+    PUSHBUTTON      "",IDC_PICK_BUTTON,39,253,18,12,BS_OWNERDRAW
+
+
+
+    COMBOBOX        IDC_PICK_SAMPLE_COMBO,59,253,65,100,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+
+
+
+    COMBOBOX        IDC_COLOR_SPACE_COMBO,126,253,80,100,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+
+
+
+END
+
+
+
+
+
+
+
+IDD_BIG_PLANE DIALOGEX 0, 0, 195, 221
+
+
+
+STYLE DS_SETFONT | WS_CHILD | WS_CLIPCHILDREN | WS_CLIPSIBLINGS
+
+
+
+FONT 8, "Segoe UI", 0, 0, 0x1
+
+
+
+BEGIN
+
+
+
+    CONTROL         "",IDC_PICKER_PLANE,"CustPickerPlane",WS_TABSTOP | WS_CLIPSIBLINGS,1,1,194,186
+
+    PUSHBUTTON      "HS",IDC_PLANE_BTN_HS,2,192,23,14,BS_OWNERDRAW
+
+    PUSHBUTTON      "HV",IDC_PLANE_BTN_HV,27,192,23,14,BS_OWNERDRAW
+
+    PUSHBUTTON      "SV",IDC_PLANE_BTN_SV,52,192,23,14,BS_OWNERDRAW
+
+    COMBOBOX        IDC_PLANE_COMBO,77,192,116,160,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+
+
+
+
+
+
+
+
+
+
+
+END
+
+
+
+
+
+
+
+IDD_BIG_TRICIRCLE DIALOGEX 0, 0, 195, 221
+
+
+
+STYLE DS_SETFONT | WS_CHILD | WS_CLIPCHILDREN | WS_CLIPSIBLINGS
+
+
+
+FONT 8, "Segoe UI", 0, 0, 0x0
+
+
+
+BEGIN
+
+
+
+    CONTROL         "",IDC_PICKER_PAINTER,"CustPickerPainter",WS_TABSTOP | WS_CLIPSIBLINGS,1,1,193,219
+
+
+
+END
+
+
+
+
+
+
+
+IDD_BIG_MIXER DIALOGEX 0, 0, 196, 214
+
+
+
+STYLE DS_SETFONT | WS_CHILD | WS_CLIPCHILDREN | WS_CLIPSIBLINGS
+
+
+
+FONT 8, "Segoe UI", 0, 0, 0x1
+
+
+
+BEGIN
+
+
+
+    CONTROL         "",IDC_PICKER_MIXER,"CustPickerMixer",WS_TABSTOP,1,1,194,180
+
+
+
+    LTEXT           "Flow:",IDC_STATIC,3,186,20,10
+
+
+
+    CONTROL         "",IDC_FLOW_RAMP,"CustColorRamp",WS_TABSTOP,24,186,108,10
+
+
+
+    CONTROL         "",IDC_FLOW_EDIT,"CustEdit",WS_TABSTOP,135,186,22,10
+
+
+
+    CONTROL         "",IDC_FLOW_SPIN,"SpinnerControl",0x0,157,186,7,10
+
+
+
+    PUSHBUTTON      "",IDC_SETBACK,173,185,18,12,BS_OWNERDRAW
+
+
+
+    LTEXT           "LMB: Paint   |   RMB: Blend   |   MMB: Pick",IDC_STATIC,3,200,190,10
+
+
+
+    PUSHBUTTON      "+",IDC_SAVE,177,190,13,12,NOT WS_VISIBLE
+
+
+
+    COMBOBOX        IDC_PRESETS,91,190,86,50,CBS_DROPDOWN | CBS_SORT | NOT WS_VISIBLE | WS_VSCROLL | WS_TABSTOP
+
+
+
+END
+
+
+
+
+
+
+
+IDD_BIG_PALETTE DIALOGEX 0, 0, 196, 214
+
+
+
+STYLE DS_SETFONT | WS_CHILD | WS_CLIPCHILDREN | WS_CLIPSIBLINGS
+
+
+
+FONT 8, "Segoe UI", 0, 0, 0x1
+
+
+
+BEGIN
+
+
+
+    CONTROL         "",IDC_HARMONY_WHEEL,"CustPickerHarmony",WS_TABSTOP,1,1,194,156
+
+
+
+    COMBOBOX        IDC_HARMONY_SCHEME,2,160,132,120,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+
+
+
+    PUSHBUTTON      "Use Current",IDC_HARMONY_SYNC,136,160,58,13,BS_FLAT
+
+
+
+    CONTROL         "",IDC_HARMONY_SWATCH1,"Button",BS_OWNERDRAW | WS_TABSTOP,2,176,46,18
+
+
+
+    CONTROL         "",IDC_HARMONY_SWATCH2,"Button",BS_OWNERDRAW | WS_TABSTOP,51,176,46,18
+
+
+
+    CONTROL         "",IDC_HARMONY_SWATCH3,"Button",BS_OWNERDRAW | WS_TABSTOP | NOT WS_VISIBLE,100,176,46,18
+
+
+
+    CONTROL         "",IDC_HARMONY_SWATCH4,"Button",BS_OWNERDRAW | WS_TABSTOP | NOT WS_VISIBLE,149,176,45,18
+
+
+
+    PUSHBUTTON      "Save to History",IDC_HARMONY_TO_HISTORY,2,198,192,15,BS_FLAT
+
+
+
+END
+
+
+
+
+
+
+
+IDD_BIG_LIBRARY DIALOGEX 0, 0, 196, 214
+
+STYLE DS_SETFONT | WS_CHILD | WS_CLIPCHILDREN | WS_CLIPSIBLINGS
+
+FONT 8, "Segoe UI", 0, 0, 0x1
+
+BEGIN
+
+    COMBOBOX        IDC_LIB_CATALOG_COMBO,2,2,192,120,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+
+    EDITTEXT        IDC_LIB_SEARCH_EDIT,2,17,192,12,ES_AUTOHSCROLL
+
+    LISTBOX         IDC_LIB_COLOR_LIST,2,32,192,164,LBS_NOTIFY | LBS_OWNERDRAWFIXED | LBS_HASSTRINGS | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_BORDER | WS_TABSTOP
+
+    LTEXT           "0 colors",IDC_LIB_STATUS_LABEL,2,199,154,11,SS_LEFT | SS_ENDELLIPSIS
+
+    PUSHBUTTON      "Nearest",IDC_LIB_NEAREST_BTN,158,198,36,12,BS_FLAT
+
+END
+
+
+
+
+
+
+
+IDD_ABOUT_DLG DIALOGEX 0, 0, 200, 194
+
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+
+CAPTION "About CoolPicker"
+
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+
+BEGIN
+
+    EDITTEXT        IDC_ABOUT_TEXT,10,8,180,158,ES_MULTILINE | ES_READONLY | NOT WS_BORDER | WS_TABSTOP
+
+    CONTROL         "OK",ID_ABOUTDLG_OK,"CustButton",WS_TABSTOP,75,172,50,14
+
+END
+
+
+
+
+
+
+
+
+
+
+
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+//
+
+
+
+// DESIGNINFO
+
+
+
+//
+
+
+
+
+
+
+
+#ifdef APSTUDIO_INVOKED
+
+
+
+GUIDELINES DESIGNINFO
+
+
+
+BEGIN
+
+
+
+    IDD_PANEL, DIALOG
+
+
+
+    BEGIN
+
+
+
+        LEFTMARGIN, 7
+
+
+
+        RIGHTMARGIN, 375
+
+
+
+        VERTGUIDE, 61
+
+
+
+        VERTGUIDE, 165
+
+
+
+        VERTGUIDE, 255
+
+
+
+        TOPMARGIN, 7
+
+
+
+        BOTTOMMARGIN, 266
+
+
+
+        HORZGUIDE, 14
+
+
+
+        HORZGUIDE, 249
+
+
+
+    END
+
+
+
+
+
+
+
+    IDD_BIG_PLANE, DIALOG
+
+
+
+    BEGIN
+
+
+
+        LEFTMARGIN, 7
+
+
+
+        RIGHTMARGIN, 188
+
+
+
+        TOPMARGIN, 7
+
+
+
+        BOTTOMMARGIN, 214
+
+
+
+    END
+
+
+
+
+
+
+
+    IDD_BIG_TRICIRCLE, DIALOG
+
+
+
+    BEGIN
+
+
+
+        LEFTMARGIN, 7
+
+
+
+        RIGHTMARGIN, 188
+
+
+
+        TOPMARGIN, 7
+
+
+
+        BOTTOMMARGIN, 214
+
+
+
+    END
+
+
+
+
+
+
+
+    IDD_BIG_MIXER, DIALOG
+
+
+
+    BEGIN
+
+
+
+        LEFTMARGIN, 7
+
+
+
+        RIGHTMARGIN, 189
+
+
+
+        TOPMARGIN, 7
+
+
+
+        BOTTOMMARGIN, 214
+
+
+
+    END
+
+
+
+
+
+
+
+    IDD_BIG_PALETTE, DIALOG
+
+
+
+    BEGIN
+
+
+
+        LEFTMARGIN, 7
+
+
+
+        RIGHTMARGIN, 189
+
+
+
+        TOPMARGIN, 7
+
+
+
+        BOTTOMMARGIN, 214
+
+
+
+    END
+
+
+
+
+
+
+
+    IDD_BIG_LIBRARY, DIALOG
+
+    BEGIN
+
+        LEFTMARGIN, 2
+
+        RIGHTMARGIN, 194
+
+        TOPMARGIN, 2
+
+        BOTTOMMARGIN, 219
+
+    END
+
+
+
+    IDD_ABOUT_DLG, DIALOG
+
+    BEGIN
+
+        LEFTMARGIN, 10
+
+        RIGHTMARGIN, 190
+
+        TOPMARGIN, 10
+
+        BOTTOMMARGIN, 196
+
+    END
+
+
+
+END
+
+
+
+#endif    // APSTUDIO_INVOKED
+
+
+
+
+
+
+
+
+
+
+
+#ifdef APSTUDIO_INVOKED
+
+
+
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+//
+
+
+
+// TEXTINCLUDE
+
+
+
+//
+
+
+
+
+
+
+
+1 TEXTINCLUDE 
+
+
+
+BEGIN
+
+
+
+    "resource.h\0"
+
+
+
+END
+
+
+
+
+
+
+
+2 TEXTINCLUDE 
+
+
+
+BEGIN
+
+
+
+    "#include ""afxres.h""\r\n"
+
+
+
+    "\0"
+
+
+
+END
+
+
+
+
+
+
+
+3 TEXTINCLUDE 
+
+
+
+BEGIN
+
+
+
+    "\r\n"
+
+
+
+    "\0"
+
+
+
+END
+
+
+
+
+
+
+
+#endif    // APSTUDIO_INVOKED
+
+
+
+
+
+
+
+
+
+
+
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+//
+
+
+
+// Version
+
+
+
+//
+
+
+
+
+
+
+
+VS_VERSION_INFO VERSIONINFO
+
+
+
+ FILEVERSION 3,0,0,0
+
+
+
+ PRODUCTVERSION 3,0,0,0
+
+
+
+ FILEFLAGSMASK 0x3fL
+
+
+
+#ifdef _DEBUG
+
+
+
+ FILEFLAGS 0x1L
+
+
+
+#else
+
+
+
+ FILEFLAGS 0x0L
+
+
+
+#endif
+
+
+
+ FILEOS 0x40004L
+
+
+
+ FILETYPE 0x2L
+
+
+
+ FILESUBTYPE 0x0L
+
+
+
+BEGIN
+
+
+
+    BLOCK "StringFileInfo"
+
+
+
+    BEGIN
+
+
+
+        BLOCK "040904b0"
+
+
+
+        BEGIN
+
+
+
+            VALUE "FileVersion", "3.0.0.0"
+
+
+
+            VALUE "InternalName", "Cool Picker"
+
+
+
+            VALUE "OriginalFilename", "Cool Picker.dlu"
+
+
+
+            VALUE "ProductName", "3D Studio MAX"
+
+
+
+            VALUE "ProductVersion", "3.0.0.0"
+
+
+
+            VALUE "FileDescription", "Flexible Color Picker"
+
+
+
+            VALUE "Comments", "TECH: "
+
+
+
+        END
+
+
+
+    END
+
+
+
+    BLOCK "VarFileInfo"
+
+
+
+    BEGIN
+
+
+
+        VALUE "Translation", 0x409, 1200
+
+
+
+    END
+
+
+
+END
+
+
+
+
+
+
+
+
+
+
+
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+//
+
+
+
+// Bitmap
+
+
+
+//
+
+
+
+
+
+
+
+IDB_PLANE               BITMAP                  "resource\plane.bmp"
+
+
+
+
+
+
+
+IDB_BIG                 BITMAP                  "resource\big.bmp"
+
+
+
+
+
+
+
+
+
+
+
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+//
+
+
+
+// Icon
+
+
+
+//
+
+
+
+
+
+
+
+// Icon with lowest ID value placed first to ensure application icon
+
+
+
+// remains consistent on all systems.
+
+
+
+IDI_SETBACK             ICON                    "resource\setback.ico"
+
+
+
+IDI_PICKER              ICON                    "resource\picker.ico"
+
+
+
+
+
+
+
+
+
+
+
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+//
+
+
+
+// Cursor
+
+
+
+//
+
+
+
+
+
+
+
+IDC_SCREEN_PICKER       CURSOR                  "resource\cursor1.cur"
+
+
+
+
+
+
+
+
+
+
+
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+//
+
+
+
+// AFX_DIALOG_LAYOUT
+
+
+
+//
+
+
+
+
+
+
+
+IDD_PANEL AFX_DIALOG_LAYOUT
+
+
+
+BEGIN
+
+
+
+    0
+
+
+
+END
+
+
+
+
+
+
+
+
+
+
+
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+//
+
+
+
+// String Table
+
+
+
+//
+
+
+
+
+
+
+
+STRINGTABLE
+
+
+
+BEGIN
+
+
+
+    IDS_LIBDESCRIPTION      "Flexible Color Picker"
+
+
+
+    IDS_CATEGORY            "Color Picker"
+
+
+
+    IDS_CLASS_NAME          "CoolPicker 3.0"
+
+
+
+    IDS_PARAMS              "Parameters"
+
+
+
+    IDS_SPIN                "Spin"
+
+
+
+END
+
+
+
+
+
+
+
+#endif    // English (United States) resources
+
+
+
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#ifndef APSTUDIO_INVOKED
+
+
+
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+//
+
+
+
+// Generated from the TEXTINCLUDE 3 resource.
+
+
+
+//
+
+
+
+
+
+
+
+
+
+
+
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#endif    // not APSTUDIO_INVOKED
+
+
+
+
+
+
+

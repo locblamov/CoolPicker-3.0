@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Hybrid|x64">
+      <Configuration>Hybrid</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectName>CoolPicker_2022</ProjectName>
+    <ProjectGuid>{B3786A01-C0F4-4BC6-9B02-C7A783EB0222}</ProjectGuid>
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <MaxSDK Condition="'$(ADSK_3DSMAX_SDK_2022)'!=''">$(ADSK_3DSMAX_SDK_2022)</MaxSDK>
+    <MaxSDK Condition="'$(MaxSDK)'=='' and '$(ADSK_3DSMAX_SDK_2023)'!=''">$(ADSK_3DSMAX_SDK_2023)</MaxSDK>
+    <MaxSDK Condition="'$(MaxSDK)'==''">C:\Program Files\Autodesk\3ds Max 2023 SDK\maxsdk</MaxSDK>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <Import Project="$(MaxSDK)\ProjectSettings\PropertySheets\3dsmax.general.project.settings.props" />
+  <PropertyGroup>
+    <PlatformToolset>v143</PlatformToolset>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(MaxSDK)\ProjectSettings\PropertySheets\3dsmax.cpp.props" />
+  </ImportGroup>
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.30319.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(ADSK_3DSMAX_x64_2022)\plugins\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Hybrid|x64'">$(ADSK_3DSMAX_x64_2022)\plugins\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(ProjectDir)Build\3DSMAX_2022\</OutDir>
+    <IntDir>$(ProjectDir)Build\log\$(ProjectName).$(PlatformShortName)\</IntDir>
+    <TargetName>CoolPick_V3</TargetName>
+    <TargetExt>.dlu</TargetExt>
+    <PostBuildEventUseInBuild Condition="'$(Configuration)|$(Platform)'=='Hybrid|x64'">false</PostBuildEventUseInBuild>
+    <PostBuildEventUseInBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</PostBuildEventUseInBuild>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <PostBuildEventUseInBuild>false</PostBuildEventUseInBuild>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <PreprocessorDefinitions>_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir)CoolPicker;$(MaxSdkInc);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <WarningLevel>Level3</WarningLevel>
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='Hybrid|x64'">/we4267 /we4311 /we4312 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='Release|x64'">/we4267 /we4311 /we4312 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <AdditionalLibraryDirectories>$(MaxSdkLib);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>comctl32.lib;bmm.lib;core.lib;geom.lib;gfx.lib;mesh.lib;maxutil.lib;maxscrpt.lib;gup.lib;paramblk2.lib;msimg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <ModuleDefinitionFile>CoolPicker\CoolPick.def</ModuleDefinitionFile>
+      <GenerateDebugInformation Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</GenerateDebugInformation>
+      <BaseAddress Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+      </BaseAddress>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="CoolPicker\CoolPick.cpp" />
+    <ClCompile Include="CoolPicker\CoolPicker.cpp" />
+    <ClCompile Include="CoolPicker\DllEntry.cpp" />
+    <ClCompile Include="CoolPicker\Render\RampPrimitives.cpp" />
+    <ClCompile Include="CoolPicker\Views\IColRamp.cpp" />
+    <ClCompile Include="CoolPicker\Views\IPickerMixer.cpp" />
+    <ClCompile Include="CoolPicker\Views\IPickerHarmony.cpp" />
+    <ClCompile Include="CoolPicker\Views\IPickerLibrary.cpp" />
+    <ClCompile Include="CoolPicker\Data\RalClassic.cpp" />
+    <ClCompile Include="CoolPicker\Math\ColorMath.cpp" />
+    <ClCompile Include="CoolPicker\Math\ColorTempMath.cpp" />
+    <ClCompile Include="CoolPicker\Math\ColorHarmonyMath.cpp" />
+    <ClCompile Include="CoolPicker\Model\ColorState.cpp" />
+    <ClCompile Include="CoolPicker\Render\OffscreenBuffer.cpp" />
+    <ClCompile Include="CoolPicker\Render\VectorPrimitives.cpp" />
+    <ClCompile Include="CoolPicker\Views\CanvasView.cpp" />
+    <ClCompile Include="CoolPicker\UI\CoolPickerWindow.cpp" />
+    <ClCompile Include="CoolPicker\UI\AboutDialog.cpp" />
+    <ClCompile Include="CoolPicker\UI\RalPopup.cpp" />
+    <ClCompile Include="CoolPicker\UI\PickerSettingsStore.cpp" />
+    <ClCompile Include="CoolPicker\UI\AccordionLayoutController.cpp" />
+    <ClCompile Include="CoolPicker\UI\HistoryPalettePanel.cpp" />
+    <ClCompile Include="CoolPicker\UI\ScreenEyedropper.cpp" />
+    <ClCompile Include="CoolPicker\UI\ChannelSlidersPanel.cpp" />
+    <ClCompile Include="CoolPicker\UI\PickerCustomControls.cpp" />
+    <ClCompile Include="CoolPicker\UI\Win32UiHelpers.cpp" />
+    <ClCompile Include="CoolPicker\MaxBridge\MaxColPickAdapter.cpp" />
+    <ClCompile Include="CoolPicker\Math\KelvinTable.cpp" />
+    <ClCompile Include="CoolPicker\MaxBridge\HostSwatchLookup.cpp" />
+    <ClCompile Include="CoolPicker\MaxBridge\HostColorCache.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="CoolPicker\CoolPick.def" />
+    <None Include="CoolPicker\resource\big.bmp" />
+    <None Include="CoolPicker\resource\cursor1.cur" />
+    <None Include="CoolPicker\resource\FlyingPot.gif" />
+    <None Include="CoolPicker\resource\plane.bmp" />
+    <None Include="README.md" />
+    <None Include="CoolPicker\resource\setback.ico" />
+    <None Include="version_history.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="CoolPicker\CoolPick.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="CoolPicker\CoolPick.h" />
+    <ClInclude Include="CoolPicker\CoolPicker.h" />
+    <ClInclude Include="CoolPicker\initialize_coolpick_windows.h" />
+    <ClInclude Include="CoolPicker\resource.h" />
+    <ClInclude Include="CoolPicker\Common\DebugLog.h" />
+    <ClInclude Include="CoolPicker\Common\FastIni.h" />
+    <ClInclude Include="CoolPicker\Common\Profiler.h" />
+    <ClInclude Include="CoolPicker\Common\Version.h" />
+    <ClInclude Include="CoolPicker\Common\global_constants.h" />
+    <ClInclude Include="CoolPicker\Data\PaintBucketIcon.h" />
+    <ClInclude Include="CoolPicker\Data\PantoneData.h" />
+    <ClInclude Include="CoolPicker\Data\PipetteIcon.h" />
+    <ClInclude Include="CoolPicker\Data\RalClassic.h" />
+    <ClInclude Include="CoolPicker\Math\ColorHarmonyMath.h" />
+    <ClInclude Include="CoolPicker\Math\ColorMath.h" />
+    <ClInclude Include="CoolPicker\Math\ColorSpaceUtil.h" />
+    <ClInclude Include="CoolPicker\Math\ColorTempMath.h" />
+    <ClInclude Include="CoolPicker\Math\KelvinTable.h" />
+    <ClInclude Include="CoolPicker\MaxBridge\MaxColPickAdapter.h" />
+    <ClInclude Include="CoolPicker\Model\ColorEvents.h" />
+    <ClInclude Include="CoolPicker\Model\ColorState.h" />
+    <ClInclude Include="CoolPicker\Render\OffscreenBuffer.h" />
+    <ClInclude Include="CoolPicker\Render\RampPrimitives.h" />
+    <ClInclude Include="CoolPicker\Render\VectorPrimitives.h" />
+    <ClInclude Include="CoolPicker\UI\AboutDialog.h" />
+    <ClInclude Include="CoolPicker\UI\AccordionLayoutController.h" />
+    <ClInclude Include="CoolPicker\UI\ChannelSlidersPanel.h" />
+    <ClInclude Include="CoolPicker\UI\CoolPickerWindow.h" />
+    <ClInclude Include="CoolPicker\UI\HistoryPalettePanel.h" />
+    <ClInclude Include="CoolPicker\UI\PickerCustomControls.h" />
+    <ClInclude Include="CoolPicker\UI\PickerSettingsStore.h" />
+    <ClInclude Include="CoolPicker\UI\RalPopup.h" />
+    <ClInclude Include="CoolPicker\UI\ScreenEyedropper.h" />
+    <ClInclude Include="CoolPicker\UI\Win32UiHelpers.h" />
+    <ClInclude Include="CoolPicker\Views\CanvasView.h" />
+    <ClInclude Include="CoolPicker\Views\IColRamp.h" />
+    <ClInclude Include="CoolPicker\Views\IPickerHarmony.h" />
+    <ClInclude Include="CoolPicker\Views\IPickerLibrary.h" />
+    <ClInclude Include="CoolPicker\Views\IPickerMixer.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>
